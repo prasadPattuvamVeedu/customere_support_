@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Can I request a refund for a product I no longer want?",
+    "answer": "No, refunds are only valid for damaged or defective products within 7 days of delivery."
+  },
+  {
+    "question": "How long does it take for a refund to be processed?",
+    "answer": "Refunds will be processed within 5-7 business days."
+  },
+  {
+    "question": "What is the timeframe for requesting a replacement?",
+    "answer": "Replacements are allowed within 10 days of delivery for damaged or wrong items."
+  },
+  {
+    "question": "Do electronic products come with a warranty?",
+    "answer": "Yes, electronic products come with a 6-month warranty."
+  },
+  {
+    "question": "How long does standard delivery take?",
+    "answer": "Standard delivery typically takes 3-5 days, but there may be delays due to weather or logistics."
+  },
+  {
+    "question": "Can I cancel my order after it has been shipped?",
+    "answer": "No, orders can only be cancelled before shipping."
+  },
+  {
+    "question": "What is the timeframe for requesting a refund for a damaged product?",
+    "answer": "Customers can request a refund for damaged products within 7 days of delivery."
+  },
+  {
+    "question": "Can I request a replacement for a product I no longer want?",
+    "answer": "No, replacements are only allowed for damaged or wrong items within 10 days of delivery."
+  },
+  {
+    "question": "Is there a warranty for non-electronic products?",
+    "answer": "No, the warranty is only applicable for electronic products and is valid for 6 months."
+  },
+  {
+    "question": "What should I do if my order is delayed?",
+    "answer": "If your order is delayed, it may be due to weather or logistics issues. Please contact customer service for further assistance."
+  },
+  {
+    "question": "Can I cancel my order if it is already in transit?",
+    "answer": "No, orders can only be cancelled before shipping."
+  },
+  {
+    "question": "How can I request a refund for a defective product?",
+    "answer": "Customers can request a refund for defective products within 7 days of delivery."
+  },
+  {
+    "question": "What happens if I receive a wrong item?",
+    "answer": "You can request a replacement within 10 days of delivery for any wrong items received."
+  },
+  {
+    "question": "What is included in the electronic product warranty?",
+    "answer": "The electronic product warranty is valid for 6 months from the date of purchase and covers manufacturing defects."
+  },
+  {
+    "question": "How will I know if my order is delayed?",
+    "answer": "If your order is delayed, you will be notified by email or through the tracking information provided."
+  },
+  {
+    "question": "Can I cancel my order after payment has been processed?",
+    "answer": "Orders can only be cancelled before shipping. Once payment is processed, the order cannot be cancelled."
+  },
+  {
+    "question": "Is there a restocking fee for returned items?",
+    "answer": "No, there is no restocking fee for returned items as long as they meet the refund criteria."
+  },
+  {
+    "question": "What should I do if I receive a damaged product?",
+    "answer": "You can request a refund within 7 days of delivery for any damaged products received."
+  },
+  {
+    "question": "Can I exchange my product for a different item?",
+    "answer": "No, exchanges are only allowed for damaged or wrong items within 10 days of delivery."
+  },
+  {
+    "question": "Are there any exceptions to the refund policy?",
+    "answer": "Refunds are only valid for damaged or defective products within 7 days of delivery, with no exceptions."
+  }
+]

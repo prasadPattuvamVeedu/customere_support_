@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Can I get a refund if I change my mind about the product?",
+    "answer": "No, refunds are only valid for damaged or defective products and must be requested within 7 days of delivery."
+  },
+  {
+    "question": "How long does it take for a refund to be processed?",
+    "answer": "Refunds will be processed within 5-7 business days once the request is approved."
+  },
+  {
+    "question": "Is replacement available for all products?",
+    "answer": "Replacement is only allowed for damaged or wrong items within 10 days of delivery."
+  },
+  {
+    "question": "What is the warranty period for electronic products?",
+    "answer": "Electronic products come with a 6 months warranty."
+  },
+  {
+    "question": "What is the standard delivery time for orders?",
+    "answer": "Standard delivery takes 3-5 days, but delays may occur due to weather or logistics."
+  },
+  {
+    "question": "Can I cancel my order after it has been shipped?",
+    "answer": "Orders can only be cancelled before they are shipped out."
+  },
+  {
+    "question": "How do I request a refund for a damaged product?",
+    "answer": "To request a refund for a damaged product, contact customer service within 7 days of delivery."
+  },
+  {
+    "question": "What is the process for requesting a replacement?",
+    "answer": "To request a replacement for a damaged or wrong item, contact customer service within 10 days of delivery."
+  },
+  {
+    "question": "Are there any exceptions to the refund policy?",
+    "answer": "Refunds are only valid for damaged or defective products and must be requested within 7 days of delivery, with no exceptions."
+  },
+  {
+    "question": "Can I exchange a product for a different item?",
+    "answer": "Exchanges are not allowed. Only replacements for damaged or wrong items are permitted."
+  },
+  {
+    "question": "What should I do if my electronic product stops working within the warranty period?",
+    "answer": "If your electronic product malfunctions within the 6 months warranty period, contact customer service for assistance."
+  },
+  {
+    "question": "How can I track the delivery status of my order?",
+    "answer": "You can track the delivery status of your order using the provided tracking number on our website."
+  },
+  {
+    "question": "What happens if my order is delayed beyond the estimated delivery time?",
+    "answer": "Delays in delivery may occur due to weather or logistics. Contact customer service for assistance if your order is significantly delayed."
+  },
+  {
+    "question": "Can I modify my order after it has been placed?",
+    "answer": "Orders can only be cancelled before they are shipped out. Contact customer service for any modifications needed."
+  },
+  {
+    "question": "Is there a restocking fee for returned items?",
+    "answer": "There is no restocking fee for returned items if they meet the criteria for a refund."
+  },
+  {
+    "question": "What should I do if I receive a wrong item in my order?",
+    "answer": "Contact customer service within 10 days of delivery to request a replacement for the wrong item."
+  },
+  {
+    "question": "Are there any limitations to the warranty for electronic products?",
+    "answer": "The warranty for electronic products is valid for 6 months from the date of purchase with no limitations."
+  },
+  {
+    "question": "Can I return a product for a refund after the 7-day window?",
+    "answer": "Refunds are only valid within 7 days of delivery for damaged or defective products, with no exceptions for returns outside of this period."
+  },
+  {
+    "question": "What happens if my order is lost during delivery?",
+    "answer": "If your order is lost during delivery, contact customer service for assistance in tracking down the package or processing a replacement order."
+  },
+  {
+    "question": "Can I request a refund for a defective product after the 7-day window?",
+    "answer": "Refunds for defective products must be requested within 7 days of delivery. Contact customer service for further assistance in case of defects beyond this period."
+  }
+]
